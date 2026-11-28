@@ -1,0 +1,18 @@
+[package]
+name = "ppackaging"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-2-Clause OR Apache-2.0"
+description = "Fast drop-in replacement for Python packaging utilities"
+
+[lib]
+name = "_ppackaging"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pyo3 = { version = "0.28", features = ["abi3-py39"] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+opt-level = 3

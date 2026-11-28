@@ -1,0 +1,12 @@
+AGENTS.md
+CLAUDE.md
+.venv/
+target/
+dist/
+*.so
+*.pyd
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
